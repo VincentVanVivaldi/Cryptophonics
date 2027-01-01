@@ -1,0 +1,42 @@
+name: "Opus I — Submit both keys"
+description: "Public answers for Cannot the Primary Be Prime?"
+title: "[SPOILER] Opus I — Cannot the Primary Be Prime?"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Your answers will be public.** Keep the title unchanged so other listeners can avoid spoilers.
+        Enter both sequences in score order. Use A through G without spaces.
+        The first verified correct pair earns recognition in the Hall of Curious Minds.
+        For a correction, submit a new issue. The new submission time applies.
+  - type: input
+    id: without-one
+    attributes:
+      label: "Without 1"
+      description: "Enter the eleven note letters."
+    validations:
+      required: true
+  - type: input
+    id: with-one
+    attributes:
+      label: "With 1"
+      description: "Enter the twelve note letters, including the first note."
+    validations:
+      required: true
+  - type: dropdown
+    id: credit
+    attributes:
+      label: "Hall of Curious Minds"
+      description: "Your GitHub profile remains visible on the public issue either way."
+      options:
+        - "Credit my GitHub username"
+        - "List me as anonymous in the Hall"
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: "Public submission"
+      options:
+        - label: "I understand that anyone can read my answers after I submit."
+          required: true
