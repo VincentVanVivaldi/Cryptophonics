@@ -1,0 +1,12 @@
+title: '[General] '
+body:
+- type: markdown
+  attributes:
+    value: Keep active enigmas spoiler-free. [Submit both Opus I keys through the public discovery form](https://github.com/VincentVanVivaldi/Cryptophonics/issues/new?template=opus-i.yml).
+- type: textarea
+  id: field-1
+  attributes:
+    label: Discussion
+    description: Start a conversation or introduce yourself.
+  validations:
+    required: true

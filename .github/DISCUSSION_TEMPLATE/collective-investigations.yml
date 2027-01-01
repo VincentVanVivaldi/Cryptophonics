@@ -1,0 +1,37 @@
+title: '[Collaboration] '
+body:
+- type: markdown
+  attributes:
+    value: Invite others to join you. Use GitHub usernames and keep personal contact details
+      private. Keep the title and discussion spoiler-free until the Solution Manual appears.
+      [Submit an Opus I discovery](https://github.com/VincentVanVivaldi/Cryptophonics/issues/new?template=opus-i.yml)
+      through the public issue form. For Opus I, each member submits both keys separately with
+      the same team name and full roster.
+- type: input
+  id: piece
+  attributes:
+    label: Composition or enigma
+    description: Give the opus and title. Add a timestamp or score reference if useful.
+  validations:
+    required: true
+- type: textarea
+  id: goal
+  attributes:
+    label: Shared question
+    description: What would you like to investigate together?
+  validations:
+    required: true
+- type: textarea
+  id: tasks
+  attributes:
+    label: How can someone help?
+    description: Suggest a first task, such as comparing two passages or checking a transcription.
+  validations:
+    required: true
+- type: input
+  id: join
+  attributes:
+    label: How to join
+    description: Tell people how to respond here. Include a proposed team name if you have one.
+  validations:
+    required: false

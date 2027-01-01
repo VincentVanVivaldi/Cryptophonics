@@ -1,0 +1,30 @@
+title: '[Enigma] '
+body:
+- type: textarea
+  id: field-1
+  attributes:
+    label: The enigma
+    description: Introduce the composition and present the challenge in your own words.
+  validations:
+    required: true
+- type: textarea
+  id: field-2
+  attributes:
+    label: What to discover
+    description: Explain what counts as a complete answer without giving away the method.
+  validations:
+    required: false
+- type: textarea
+  id: field-3
+  attributes:
+    label: Listening and reading
+    description: Link the recording, accessible score, guide and interactive puzzle.
+  validations:
+    required: false
+- type: textarea
+  id: field-4
+  attributes:
+    label: How to participate
+    description: Include the submission link and spoiler guidance.
+  validations:
+    required: false

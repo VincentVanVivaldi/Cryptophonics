@@ -1,0 +1,23 @@
+title: '[Laboratory] '
+body:
+- type: textarea
+  id: field-1
+  attributes:
+    label: Experiment or tool
+    description: Describe the goal and the material you used.
+  validations:
+    required: true
+- type: textarea
+  id: field-2
+  attributes:
+    label: Procedure
+    description: Give reproducible steps, including software versions where relevant.
+  validations:
+    required: false
+- type: textarea
+  id: field-3
+  attributes:
+    label: Results
+    description: Share observations, limitations or a question for collaborators.
+  validations:
+    required: false

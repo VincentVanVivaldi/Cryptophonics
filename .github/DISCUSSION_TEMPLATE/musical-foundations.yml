@@ -1,0 +1,23 @@
+title: '[Music] '
+body:
+- type: textarea
+  id: field-1
+  attributes:
+    label: Musical concept
+    description: Introduce a technique, tradition or listening question.
+  validations:
+    required: true
+- type: textarea
+  id: field-2
+  attributes:
+    label: Example
+    description: Point to a score, recording or accessible description.
+  validations:
+    required: false
+- type: textarea
+  id: field-3
+  attributes:
+    label: Connection to Cryptophonics
+    description: What might the listener discover?
+  validations:
+    required: false

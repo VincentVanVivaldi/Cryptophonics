@@ -1,0 +1,26 @@
+title: '[Investigation] '
+body:
+- type: markdown
+  attributes:
+    value: Keep active enigmas spoiler-free. [Submit both Opus I keys through the public discovery form](https://github.com/VincentVanVivaldi/Cryptophonics/issues/new?template=opus-i.yml).
+- type: textarea
+  id: field-1
+  attributes:
+    label: Passage
+    description: Identify the composition and give a timestamp or score reference.
+  validations:
+    required: true
+- type: textarea
+  id: field-2
+  attributes:
+    label: Approach
+    description: Describe what you examined and how another listener could repeat it.
+  validations:
+    required: false
+- type: textarea
+  id: field-3
+  attributes:
+    label: Open questions
+    description: What remains uncertain?
+  validations:
+    required: false

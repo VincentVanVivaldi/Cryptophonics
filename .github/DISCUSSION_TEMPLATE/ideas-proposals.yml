@@ -1,0 +1,34 @@
+title: '[Proposal] '
+body:
+- type: markdown
+  attributes:
+    value: Propose a small experiment, a new technique or an improvement to Cryptophonics. Early
+      ideas are welcome.
+- type: textarea
+  id: question
+  attributes:
+    label: What would you like to investigate?
+    description: Give one question or problem in plain language.
+  validations:
+    required: true
+- type: textarea
+  id: method
+  attributes:
+    label: First experiment
+    description: Describe the material, the steps and what you would compare.
+  validations:
+    required: true
+- type: textarea
+  id: outcome
+  attributes:
+    label: How would you judge the result?
+    description: What evidence would support the idea? What might count against it?
+  validations:
+    required: true
+- type: textarea
+  id: resources
+  attributes:
+    label: References and collaborators
+    description: Credit prior work or describe what help you need.
+  validations:
+    required: false

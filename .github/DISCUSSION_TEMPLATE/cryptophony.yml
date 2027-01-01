@@ -1,0 +1,23 @@
+title: '[Cryptophony] '
+body:
+- type: textarea
+  id: field-1
+  attributes:
+    label: Musical idea
+    description: What information would you like the music to carry?
+  validations:
+    required: true
+- type: textarea
+  id: field-2
+  attributes:
+    label: Technique
+    description: Explain the musical choices and how a listener could recognize the signal.
+  validations:
+    required: false
+- type: textarea
+  id: field-3
+  attributes:
+    label: Example
+    description: Use a short original example or link to your own work.
+  validations:
+    required: false

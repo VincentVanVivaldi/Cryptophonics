@@ -1,0 +1,23 @@
+title: '[Mathematics] '
+body:
+- type: textarea
+  id: field-1
+  attributes:
+    label: Question or result
+    description: Define the objects, assumptions and claim.
+  validations:
+    required: true
+- type: textarea
+  id: field-2
+  attributes:
+    label: Musical connection
+    description: Show how the idea applies to a musical example.
+  validations:
+    required: false
+- type: textarea
+  id: field-3
+  attributes:
+    label: Reasoning
+    description: Include a derivation, counterexample or reference.
+  validations:
+    required: false

@@ -1,0 +1,23 @@
+title: '[Creation] '
+body:
+- type: textarea
+  id: field-1
+  attributes:
+    label: Your work
+    description: Describe what you made and share a link or accessible example.
+  validations:
+    required: true
+- type: textarea
+  id: field-2
+  attributes:
+    label: Credits
+    description: Name collaborators and sources.
+  validations:
+    required: false
+- type: textarea
+  id: field-3
+  attributes:
+    label: Feedback
+    description: What would you like others to listen for or try?
+  validations:
+    required: false

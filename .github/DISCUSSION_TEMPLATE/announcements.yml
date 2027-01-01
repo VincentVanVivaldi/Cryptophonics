@@ -1,0 +1,16 @@
+title: '[Announcement] '
+body:
+- type: textarea
+  id: field-1
+  attributes:
+    label: What changed?
+    description: Lead with the news and who it affects.
+  validations:
+    required: true
+- type: textarea
+  id: field-2
+  attributes:
+    label: Next steps
+    description: Include dates and relevant links if readers need to act.
+  validations:
+    required: false

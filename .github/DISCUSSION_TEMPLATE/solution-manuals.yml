@@ -1,0 +1,23 @@
+title: '[Solution manual] '
+body:
+- type: textarea
+  id: field-1
+  attributes:
+    label: Composition and edition
+    description: Identify the opus, title and revision.
+  validations:
+    required: true
+- type: textarea
+  id: field-2
+  attributes:
+    label: Manual
+    description: Link the released manual and describe what it covers.
+  validations:
+    required: false
+- type: textarea
+  id: field-3
+  attributes:
+    label: Further discussion
+    description: Invite other approaches. Mark spoilers before revealing details.
+  validations:
+    required: false

@@ -1,0 +1,35 @@
+title: '[Hypothesis] '
+body:
+- type: markdown
+  attributes:
+    value: Keep the title and discussion spoiler-free until the Solution Manual appears. [Submit
+      an Opus I discovery](https://github.com/VincentVanVivaldi/Cryptophonics/issues/new?template=opus-i.yml)
+      through the public issue form.
+- type: input
+  id: piece
+  attributes:
+    label: Composition or enigma
+    description: Give the opus and title. Add a timestamp or score reference if useful.
+  validations:
+    required: true
+- type: textarea
+  id: observation
+  attributes:
+    label: What did you notice?
+    description: Describe something another listener or score reader can check.
+  validations:
+    required: true
+- type: textarea
+  id: hypothesis
+  attributes:
+    label: What might explain it?
+    description: State your idea. What else could account for the same observation?
+  validations:
+    required: true
+- type: textarea
+  id: test
+  attributes:
+    label: How could someone test it?
+    description: Give one prediction and an observation that would make you reconsider.
+  validations:
+    required: true

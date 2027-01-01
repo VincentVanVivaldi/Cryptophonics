@@ -1,0 +1,19 @@
+title: '[Question] '
+body:
+- type: markdown
+  attributes:
+    value: Keep active enigmas spoiler-free. [Submit both Opus I keys through the public discovery form](https://github.com/VincentVanVivaldi/Cryptophonics/issues/new?template=opus-i.yml).
+- type: textarea
+  id: field-1
+  attributes:
+    label: Your question
+    description: Ask one question about the music, the puzzle or the project.
+  validations:
+    required: true
+- type: textarea
+  id: field-2
+  attributes:
+    label: Context
+    description: Include a timestamp, page or step where you got stuck.
+  validations:
+    required: false

@@ -1,0 +1,23 @@
+title: '[Recognition] '
+body:
+- type: textarea
+  id: field-1
+  attributes:
+    label: Discovery
+    description: Identify the opus, composition and achievement without revealing the keys.
+  validations:
+    required: true
+- type: textarea
+  id: field-2
+  attributes:
+    label: Credit
+    description: Use the confirmed public credit line for the individual or team.
+  validations:
+    required: false
+- type: textarea
+  id: field-3
+  attributes:
+    label: Record
+    description: Add the verification date and link to the Hall.
+  validations:
+    required: false
