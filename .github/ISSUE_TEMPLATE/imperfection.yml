@@ -1,0 +1,49 @@
+name: Report an imperfection or propose an improvement
+description: "Report a typo, error, broken link, bug or accessibility problem."
+title: "[Imperfection] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public report. Please omit puzzle answers and personal information."
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: Contribution
+      options: [Imperfection report, Suggestion, Correction]
+    validations:
+      required: true
+  - type: dropdown
+    id: credit
+    attributes:
+      label: Hall credit
+      description: "Your issue is public either way. Approved contributions can appear in the Hall of Contributors."
+      options:
+        - "Yes, credit my GitHub account"
+        - "No, omit me from the Hall"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [Typo, Musical or mathematical error, Website bug, Broken link, Accessibility, Other]
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where did you notice it?
+      description: "Give the page, URL, measure or timestamp."
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: What did you notice or what would you improve?
+      description: "For a bug, include steps to reproduce it and the browser or device."
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested correction

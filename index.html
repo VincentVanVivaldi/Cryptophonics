@@ -1,13 +1,174 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cryptophonics · Vincent Van Vivaldi</title>
-<style>
-*{box-sizing:border-box}body{margin:0;color:#fff6e3;background:#101b40;font:1.1rem/1.6 system-ui,sans-serif}main,header,footer{width:min(68rem,90%);margin:auto}header,footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1em;padding:1.5rem 0;font-size:.95rem}header{border-bottom:1px solid #58627f}main{display:grid;grid-template-columns:5fr 6fr;align-items:center;gap:5%;padding:4rem 0}img{width:100%;display:block}h1{font:normal clamp(2.4rem,5vw,4.7rem)/1.04 Georgia,serif;margin:.3em 0}strong,header,a{color:#ffda87}strong{font-size:.87rem;letter-spacing:.13em}a{display:inline-block;text-underline-offset:.23em;padding:.4em 0}a:focus-visible{outline:3px solid white;outline-offset:4px}.go{background:#ffda87;color:#101b40;text-decoration:none;font-weight:700;padding:.8em 1em;border-radius:.3em;margin:.4rem 0}.go:hover{background:white}footer{border-top:1px solid #58627f}small{display:block;margin-top:1rem;color:#d6dff5}@media(max-width:750px){main{display:block;padding:1.5rem 0}img{width:min(70%,18rem);margin:0 auto 1.5rem}}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cryptophonics · Vincent Van Vivaldi</title><style>
+:root{--night:#101b40;--gold:#ffda87;--brass:#b28b49;--paper:#fff6e3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--paper);font:1.06rem/1.55 system-ui,sans-serif}
+header,main,footer{width:92%;max-width:74rem;margin-inline:auto}
+header,footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem;padding:1.55rem .2rem;font-size:.95rem}
+header,strong,a{color:var(--gold)}
+footer{color:#d6dff5}
+main{padding-block:1rem}
+.discography{position:relative;isolation:isolate;border:2px solid var(--gold);padding:clamp(3rem,4.6vw,4.6rem) clamp(2rem,4vw,4rem);background:#0c1739;box-shadow:0 14px 36px #02091f44}
+.discography::before{content:"";position:absolute;inset:7px;border:1px solid var(--brass);pointer-events:none;z-index:-1}
+.corner,.seal,.legend{position:absolute;pointer-events:none;color:var(--gold)}
+.corner{width:clamp(42px,5.6vw,72px);height:auto;aspect-ratio:1}
+.nw{left:-2px;top:-2px}
+.ne{right:-2px;top:-2px;transform:scaleX(-1)}
+.sw{left:-2px;bottom:-2px;transform:scaleY(-1)}
+.se{right:-2px;bottom:-2px;transform:scale(-1)}
+.legend,.seal{left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;background:#0c1739}
+.legend{top:-.8rem;gap:.95rem;padding:0 .85rem;font:bold .79rem/2rem system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+.legend svg{width:17px;height:17px}
+.seal{bottom:-10px;width:86px;height:27px}
+.opus{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:5%}
+img{width:100%;height:auto;display:block;outline:1px solid #b28b4999;outline-offset:4px}
+h1{font:normal clamp(2.35rem,4.7vw,4.3rem)/1.04 Georgia,serif;letter-spacing:-.025em;margin:.28em 0}
+strong{font-size:.83rem;letter-spacing:.13em}
+a{display:inline-block;text-underline-offset:.24em;padding:.38em 0;overflow-wrap:anywhere}
+a:hover{color:white}
+a:focus-visible{outline:3px solid white;outline-offset:3px}
+.go{background:var(--gold);color:var(--night);text-decoration:none;font-weight:700;padding:.78em 1em;border-radius:.25rem;margin:.35rem 0}
+.go:hover{background:var(--paper);color:var(--night)}
+small{display:block;margin-top:.9rem;padding-top:.6rem;border-top:1px solid #b28b4966;color:#d6dff5;font-size:.94rem}
+@media(max-width:52rem){
+ .opus{grid-template-columns:100%;gap:2rem}
+ img{width:min(92%,21rem);margin:auto}
+ .discography{padding:3.5rem clamp(1.5rem,6vw,3rem) 3rem}
+ body{font-size:1rem}
+ header,footer{font-size:.85rem;padding-block:1rem}
+ .legend{font-size:.68rem;gap:.45rem;padding:0 .4rem;letter-spacing:.16em}
+ h1{font-size:clamp(2rem,8vw,3.3rem)}
+ strong{font-size:.74rem;letter-spacing:.09em}
+}
+@media(forced-colors:active){.discography,.go{border:2px solid CanvasText}}
+
+h2{font:normal clamp(1.9rem,4vw,3rem)/1.15 Georgia,serif;margin:.25em 0 .55em}
+header a,footer a{text-decoration:none} header a:hover,footer a:hover{text-decoration:underline}
+header nav,footer nav{display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap}
+.intro{max-width:50rem;margin:1rem auto 3.5rem;text-align:center}
+.intro h1{font-size:clamp(2.2rem,7.5vw,5.4rem)}
+#hall{margin:3rem auto 1rem;padding:1rem 0;border-bottom:1px solid #58627f}
+.row{display:grid;grid-template-columns:2fr 1fr 2fr;gap:1rem;padding:1rem 0;border-top:1px solid #58627f}
+.row>div{overflow-wrap:anywhere}.row small{margin:0;border:0}
+#hallStatus,.placeholder{color:#becbe4;font-size:.95rem}
+@media(max-width:650px){.row{grid-template-columns:1fr;gap:.25rem} header nav{gap:.8rem}}
+#contributors{margin:3rem auto 1rem;padding:1rem 0;border-bottom:1px solid #58627f}
+#creditStatus{color:#becbe4;font-size:.95rem}.credit,.credit>div{display:flex;gap:.35rem 1.15rem;flex-wrap:wrap}
+.credit{padding:.55rem 0;border-top:1px solid #58627f}.credit>a{font-weight:bold;min-width:12rem}
+header nav{font-size:.9rem;gap:.35rem 1rem}
 </style></head><body>
-<header><b>Cryptophonics</b><span>Vincent Van Vivaldi</span></header>
-<main><img src="Opus-I-Lepus.png" alt="A numeral one joined to a question mark beneath the stars of Lepus.">
-<div><strong>MERRY ENIGMAS &nbsp; / &nbsp; OPUS I</strong><h1>Cannot the Primary Be Prime?</h1>
-<p>Listen to the opening bells twice. What changes when the first note counts? Two hidden pages await you.</p>
-<a class="go" href="be-guided-by-the-white-rabbit.html">Be Guided by the White Rabbit →</a><br>
-<a href="The-Curios-Guide-to-Cryptophonalysis-I.pdf">The Curios’ Guide to Cryptophonalysis I (PDF)</a><br>
-<nav><a href="https://youtube.com/playlist?list=PLJTxv8vD9gLM">Explore Merry Enigmas on YouTube ↗</a></nav><small><a href="https://github.com/VincentVanVivaldi/Cryptophonics/issues/new?template=opus-i.yml" target="_blank" rel="noopener noreferrer">Submit both keys on GitHub ↗</a><br>Enter individually or as a team. One representative submits both keys in one public issue. The first verified correct pair earns a place in the Hall of Curious Minds.<br><br>Share clues and spoiler-free methods in the YouTube comments. Once the Solution Manual appears, we encourage you to share your answers and compare methods.</small></div></main>
-<footer><i>Where nature leaves a trace, the mind finds a path.</i><span>MMXXVII</span></footer></body></html>
+<header><a href="./"><b>Cryptophonics</b></a><nav><a href="merry-enigmas/">Merry Enigmas</a><a href="merry-enigmas/discographies/">Discographies</a><a href="merry-enigmas/manuals/">Manuals</a><a href="./#hall">Hall of Curious Minds</a><a href="./#contributors">Hall of Contributors</a></nav></header>
+<main><div class="intro"><strong>VINCENT VAN VIVALDI</strong><h1>Cryptophonics</h1><p>How can a melody carry a second message? Cryptophonics explores how music conceals information and how listeners discover it.</p><i>I paint what cannot be seen, with what can be heard.</i></div>
+<section id="discography" class="discography" aria-label="Discography">
+<svg aria-hidden="true" class="corner nw" viewBox="0 0 72 72">
+<path fill="#0c1739" d="M1 1h52v13H39v12H26v13H14v14H1Z"/>
+<path fill="none" stroke="currentColor" stroke-width="2" d="M1 71V1h70M1 53h13V39h12V26h13V14h14V1"/>
+<path fill="none" stroke="#b28b49" d="M9 43V34H21V21H34V9H43M19 52h7V39h13V26h13v-7"/>
+<g transform="translate(6 6) scale(.95)"><path fill="currentColor" d="M7 0h3v5h2v2h5v3h-5v2h-2v5H7v-5H5v-2H0V7h5V5h2Z"/></g>
+<path fill="currentColor" d="M35 35h7v7h-7zM49 10h7v7h-7zM10 49h7v7h-7z"/></svg><svg aria-hidden="true" class="corner ne" viewBox="0 0 72 72">
+<path fill="#0c1739" d="M1 1h52v13H39v12H26v13H14v14H1Z"/>
+<path fill="none" stroke="currentColor" stroke-width="2" d="M1 71V1h70M1 53h13V39h12V26h13V14h14V1"/>
+<path fill="none" stroke="#b28b49" d="M9 43V34H21V21H34V9H43M19 52h7V39h13V26h13v-7"/>
+<g transform="translate(6 6) scale(.95)"><path fill="currentColor" d="M7 0h3v5h2v2h5v3h-5v2h-2v5H7v-5H5v-2H0V7h5V5h2Z"/></g>
+<path fill="currentColor" d="M35 35h7v7h-7zM49 10h7v7h-7zM10 49h7v7h-7z"/></svg><svg aria-hidden="true" class="corner se" viewBox="0 0 72 72">
+<path fill="#0c1739" d="M1 1h52v13H39v12H26v13H14v14H1Z"/>
+<path fill="none" stroke="currentColor" stroke-width="2" d="M1 71V1h70M1 53h13V39h12V26h13V14h14V1"/>
+<path fill="none" stroke="#b28b49" d="M9 43V34H21V21H34V9H43M19 52h7V39h13V26h13v-7"/>
+<g transform="translate(6 6) scale(.95)"><path fill="currentColor" d="M7 0h3v5h2v2h5v3h-5v2h-2v5H7v-5H5v-2H0V7h5V5h2Z"/></g>
+<path fill="currentColor" d="M35 35h7v7h-7zM49 10h7v7h-7zM10 49h7v7h-7z"/></svg><svg aria-hidden="true" class="corner sw" viewBox="0 0 72 72">
+<path fill="#0c1739" d="M1 1h52v13H39v12H26v13H14v14H1Z"/>
+<path fill="none" stroke="currentColor" stroke-width="2" d="M1 71V1h70M1 53h13V39h12V26h13V14h14V1"/>
+<path fill="none" stroke="#b28b49" d="M9 43V34H21V21H34V9H43M19 52h7V39h13V26h13v-7"/>
+<g transform="translate(6 6) scale(.95)"><path fill="currentColor" d="M7 0h3v5h2v2h5v3h-5v2h-2v5H7v-5H5v-2H0V7h5V5h2Z"/></g>
+<path fill="currentColor" d="M35 35h7v7h-7zM49 10h7v7h-7zM10 49h7v7h-7z"/></svg><div class="legend" aria-hidden="true"><svg viewBox="0 0 17 17" aria-hidden="true"><path fill="currentColor" d="M7 0h3v5h2v2h5v3h-5v2h-2v5H7v-5H5v-2H0V7h5V5h2Z"/></svg>Discography<svg viewBox="0 0 17 17" aria-hidden="true"><path fill="currentColor" d="M7 0h3v5h2v2h5v3h-5v2h-2v5H7v-5H5v-2H0V7h5V5h2Z"/></svg></div><div class="seal" aria-hidden="true"><svg width="70" height="25" viewBox="0 0 70 25"><path fill="currentColor" d="M1 11h15v2H1zm53 0h15v2H54zM18 12l3-3 3 3-3 3zm28 0 3-3 3 3-3 3z"/><g transform="translate(26.5 3.5)"><path fill="currentColor" d="M7 0h3v5h2v2h5v3h-5v2h-2v5H7v-5H5v-2H0V7h5V5h2Z"/></g></svg></div>
+<div class="opus"><a href="merry-enigmas/"><img src="merry-enigmas/Opus-I-Lepus.png" alt="Unity and a question mark share a base under the stars of Lepus."></a><div><strong>OPUS I &nbsp; / &nbsp; MMXXVII</strong><h2>Merry Enigmas</h2><p>One composition. Two readings. What changes when the first note counts?</p>
+<a href="merry-enigmas/" class="go">Explore Merry Enigmas →</a><p>I. Cannot the Primary Be Prime?</p><a href="merry-enigmas/discographies/cannot-the-primary-be-prime/be-guided-by-the-white-rabbit.html">Be Guided by the White Rabbit</a></div></div></section>
+<section id="hall"><strong>DISCOVERIES</strong><h2>Hall of Curious Minds</h2>
+<p>The first individual or team to submit both correct keys earns a place here. Each teammate submits both keys from their own GitHub account, with the same team name and full list of @usernames. The final required correct submission sets the team time.</p>
+<div class="row"><div>Op. I · Cannot the Primary Be Prime?</div><div>Enigma I<br>Two keys</div><div data-enigma="I.I.I">[…]</div></div>
+<div class="row placeholder"><div>Further discoveries</div><div>Enigma […]</div><div>Solution […]</div></div>
+<p id="hallStatus" role="status">Checking GitHub for verified entries…</p><noscript>Enable JavaScript to see live records.</noscript>
+<a href="https://github.com/VincentVanVivaldi/Cryptophonics/issues/new?template=opus-i.yml">Submit both keys on GitHub ↗</a> · Public submission</section><section id="contributors"><strong>ACKNOWLEDGEMENTS</strong><h2>Hall of Contributors</h2>
+<p>For the careful eyes and ears that catch imperfections, suggest improvements and offer corrections.</p>
+<div id="credits"></div><p id="creditStatus" role="status">Checking approved contributions…</p>
+<noscript>Enable JavaScript to see the credits.</noscript>
+<a href="https://github.com/VincentVanVivaldi/Cryptophonics/issues/new?template=imperfection.yml">Report, suggest or correct ↗</a><p>Choose public credit in the form to appear here after review.</p></section>
+<script>// Shared by the GitHub Action and the public board. Only Actions can issue receipts.
+function groupOf(r){return JSON.stringify([r.id,r.team,r.members.map(x=>x.id)])}
+function compare(a,b){return Date.parse(a.utc)-Date.parse(b.utc)||a.number-b.number}
+function aggregate(rows){
+ const groups=new Map(),complete=[];
+ for(const row of rows){
+  if(row.user?.login!=='github-actions[bot]'||row.user.type!=='Bot'||row.pull_request||row.title!=='Cryptophonics · Verified entry · I.I.I')continue;
+  try{
+   const r=JSON.parse(row.body.match(/<!--entry-v4 (.+) -->/)[1]);
+   if(r.id!=='I.I.I'||!Number.isSafeInteger(r.number)||!Number.isFinite(Date.parse(r.utc))||
+      typeof r.team!=='string'||!Array.isArray(r.members)||!r.members.length||
+      (r.team===''?r.members.length!==1:r.members.length<2)||
+      !r.members.every((x,i)=>Number.isSafeInteger(x.id)&&/^[a-z0-9-]{1,39}$/i.test(x.login)&&(!i||x.id>r.members[i-1].id))||
+      !r.members.some(x=>x.id===r.author))continue;
+   const key=groupOf(r);
+   if(!groups.has(key))groups.set(key,new Map());
+   const roster=groups.get(key),old=roster.get(r.author);
+   if(!old||compare(r,old)<0)roster.set(r.author,r);
+  }catch{}
+ }
+ for(const roster of groups.values()){
+  const last=[...roster.values()].sort(compare).pop();
+  if(roster.size===last.members.length)complete.push({...last,accounts:last.members.map(m=>m.login)});
+ }
+ return {groups,complete:complete.sort(compare)}
+}
+const apiRoot='https://api.github.com/repos/VincentVanVivaldi/Cryptophonics/issues?state=all&per_page=100&';
+async function collect(filter){
+ const rows=[];
+ for(let page=1;;page++){
+  const res=await fetch(apiRoot+filter+'&page='+page);
+  if(!res.ok)throw Error();
+  const batch=await res.json();rows.push(...batch);
+  if(batch.length<100)return rows;
+ }
+}
+function profile(name){
+ const a=document.createElement('a');a.href='https://github.com/'+name;a.textContent='@'+name;return a
+}
+async function hall(){
+ const status=document.getElementById('hallStatus');
+ try{
+  const {complete}=aggregate(await collect('creator=github-actions%5Bbot%5D'));
+  for(const node of document.querySelectorAll('[data-enigma]')){
+   const first=complete.find(x=>x.id===node.dataset.enigma);
+   if(!first){node.textContent='Awaiting discovery';continue}
+   node.textContent='';
+   if(first.team){const b=document.createElement('b');b.textContent=first.team;node.append(b,document.createElement('br'))}
+   first.accounts.forEach((name,i)=>{if(i)node.append(' · ');node.append(profile(name))});
+   const t=document.createElement('small');t.textContent=first.utc.replace('T',' ').replace('Z',' UTC');node.append(t);
+  }
+  status.textContent='First complete entry for each enigma · Times in UTC';
+ }catch{status.textContent='Live discoveries unavailable. Please refresh later.'}
+}
+async function contributors(){
+ const list=document.getElementById('credits'),status=document.getElementById('creditStatus');
+ try{
+  const rows=await collect('labels=hall-approved'),people=new Map();
+  for(const row of rows){
+   if(row.pull_request||row.user?.type!=='User'||!Number.isInteger(row.user.id)||!Number.isInteger(row.number)||!row.labels.some(x=>x.name==='hall-approved'))continue;
+   const body=(row.body||'').replace(/\r/g,'');
+   if(!/^### Hall credit\n+Yes, credit my GitHub account\s*$/m.test(body))continue;
+   const kind=body.match(/^### Contribution\n+(Imperfection report|Suggestion|Correction)\s*$/m)?.[1];
+   if(!kind||!/^[-a-z0-9]{1,39}$/i.test(row.user.login))continue;
+   if(!people.has(row.user.id))people.set(row.user.id,{name:row.user.login,items:new Map()});
+   people.get(row.user.id).items.set(row.number,kind);
+  }
+  list.textContent='';
+  for(const person of [...people.values()].sort((a,b)=>a.name.localeCompare(b.name))){
+   const line=document.createElement('div'),items=document.createElement('div');line.className='credit';
+   for(const [n,kind] of person.items){
+    const a=document.createElement('a');a.href='https://github.com/VincentVanVivaldi/Cryptophonics/issues/'+n;a.textContent=kind+' #'+n;items.append(a)
+   }
+   line.append(profile(person.name),items);list.append(line)
+  }
+  status.textContent=people.size?'Recognised contributions · Listed alphabetically':'Awaiting the first approved contribution.';
+ }catch{status.textContent='Live credits unavailable. Please refresh later.'}
+}
+Promise.all([hall(),contributors()]);
+</script></main><footer><i>Where nature leaves a trace, the mind finds a path.</i><nav><a href="https://github.com/VincentVanVivaldi/Cryptophonics/issues/new?template=imperfection.yml">Report or suggest ↗</a><span>MMXXVII</span></nav></footer></body></html>

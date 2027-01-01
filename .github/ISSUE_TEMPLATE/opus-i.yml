@@ -1,50 +1,59 @@
-name: "Opus I — Submit both keys"
-description: "Public answers for Cannot the Primary Be Prime?"
-title: "[SPOILER] Opus I — Cannot the Primary Be Prime?"
+name: "Opus I — Submit a solution"
+description: "Cannot the Primary Be Prime? · Enigma I · Public answers"
+title: "[SPOILER] Opus I — Enigma I"
 body:
   - type: markdown
     attributes:
       value: |
-        **Your answers will be public.** Keep the title unchanged so other listeners can avoid spoilers.
-        Enter both sequences in score order. Use A through G without spaces.
-        The first verified correct pair earns recognition in the Hall of Curious Minds.
-        For a correction, submit a new issue. The new submission time applies.
-  - type: input
-    id: without-one
+        **Everything submitted here is public.** Keep the title unchanged. Both keys are required for this enigma. Every teammate must submit separately with the same team name, complete roster and correct pair. The last required submission sets the team time. Corrections require a new issue.
+  - type: dropdown
+    id: puzzle
     attributes:
-      label: "Without 1"
-      description: "Enter the eleven note letters."
+      label: Enigma
+      options:
+        - "I.I.I — Cannot the Primary Be Prime?"
     validations:
       required: true
   - type: input
-    id: with-one
+    id: without
     attributes:
-      label: "With 1"
-      description: "Enter the twelve note letters, including the first note."
+      label: Without 1
+      description: Eleven note letters in score order.
+    validations:
+      required: true
+  - type: input
+    id: with
+    attributes:
+      label: With 1
+      description: Eleven note letters, beginning with the opening strike.
     validations:
       required: true
   - type: dropdown
-    id: entry
+    id: kind
     attributes:
-      label: "Who solved the enigma?"
-      description: "For a team, one representative submits both keys for everyone."
-      options:
-        - "Individual"
-        - "Team"
+      label: Entry
+      options: [Individual, Team]
     validations:
       required: true
   - type: input
-    id: credit
+    id: team
     attributes:
-      label: "Preferred Hall of Curious Minds credit"
-      description: "Enter a pseudonym, team name, agreed member names or Anonymous. The submitting account stays public."
-      placeholder: "Team Lepus — Mira and Noor"
+      label: Team name
+      description: "Individuals enter Solo. Teams must match capitalisation. Start with a letter. Use letters, numbers, spaces, periods, apostrophes or hyphens. Maximum 60 characters."
+    validations:
+      required: true
+  - type: textarea
+    id: members
+    attributes:
+      label: GitHub accounts
+      description: "Include your own @username. For teams, mention every member including yourself, separated by spaces, commas or new lines. Only list consenting members. Mentions may notify them."
+      placeholder: "@your-login @teammate"
     validations:
       required: true
   - type: checkboxes
-    id: public
+    id: consent
     attributes:
-      label: "Public submission"
+      label: Consent
       options:
-        - label: "I understand that anyone can read this issue. Everyone I name has agreed to public credit."
+        - label: I agree to public credit and public answers.
           required: true

@@ -1,0 +1,19 @@
+name: Verify discoveries
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    if: startsWith(github.event.issue.title, '[SPOILER]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node .github/verify.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
