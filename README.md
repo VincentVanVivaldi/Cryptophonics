@@ -61,11 +61,39 @@ comments section of the corresponding official YouTube release.
 Upon verification of the first complete and correct solution, the
 corresponding Solution Manual will be published and the archive updated.
 
-## Hall of Discovery
+## Hall of Curious Minds
 
-| Opus | Composition | First Cryptophonalyst | Date |
-|------|-------------|-----------------------|------|
-| I | Cannot the Primary Be Prime? | Undiscovered | — |
+*Where curiosity is honoured and discovery is immortalised.*
+
+The Hall of Curious Minds is dedicated to those whose curiosity,
+ingenuity and perseverance have unveiled the mysteries concealed
+within music.
+
+Every verified first discovery shall be recorded here in recognition
+of its contribution to the history of Cryptophonics.
+
+May their discoveries inspire questions yet unasked and illuminate
+paths yet unexplored.
+
+### Opus I — Merry Enigmas
+
+| Composition | First Discoverer | Date of Discovery | Status |
+|:------------|:----------------:|:-----------------:|:------:|
+| Cannot the Primary Be Prime? | — | — | 🔒 Undiscovered |
+
+### Conditions of Recognition
+
+- Both hidden messages must be successfully discovered.
+- Both correct keys must be published in a single comment under
+  the corresponding official YouTube release.
+- Priority shall be determined by the earliest verifiable
+  correct submission.
+- Discoverers may be recognised by their name, pseudonym or
+  preferred public identity.
+- Original alternative methods of discovery may receive
+  independent recognition.
+
+*May every discovery become the beginning of another.*
 
 ## Codex Cryptophonicus
 
