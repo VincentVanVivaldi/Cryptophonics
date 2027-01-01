@@ -1,0 +1,50 @@
+name: "Opus I — Submit both keys"
+description: "Public answers for Cannot the Primary Be Prime?"
+title: "[SPOILER] Opus I — Cannot the Primary Be Prime?"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Your answers will be public.** Keep the title unchanged so other listeners can avoid spoilers.
+        Enter both sequences in score order. Use A through G without spaces.
+        The first verified correct pair earns recognition in the Hall of Curious Minds.
+        For a correction, submit a new issue. The new submission time applies.
+  - type: input
+    id: without-one
+    attributes:
+      label: "Without 1"
+      description: "Enter the eleven note letters."
+    validations:
+      required: true
+  - type: input
+    id: with-one
+    attributes:
+      label: "With 1"
+      description: "Enter the twelve note letters, including the first note."
+    validations:
+      required: true
+  - type: dropdown
+    id: entry
+    attributes:
+      label: "Who solved the enigma?"
+      description: "For a team, one representative submits both keys for everyone."
+      options:
+        - "Individual"
+        - "Team"
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: "Preferred Hall of Curious Minds credit"
+      description: "Enter a pseudonym, team name, agreed member names or Anonymous. The submitting account stays public."
+      placeholder: "Team Lepus — Mira and Noor"
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: "Public submission"
+      options:
+        - label: "I understand that anyone can read this issue. Everyone I name has agreed to public credit."
+          required: true

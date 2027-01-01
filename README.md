@@ -1,108 +1,53 @@
 # Cryptophonics
-An interdisciplinary exploration of the concealment and discovery of information through music. The official archive of Vincent Van Vivaldi’s Cryptophonic works.
-
 
 *I paint what cannot be seen, with what can be heard.*
 
 — Vincent Van Vivaldi
 
----
+Cryptophonics explores how music can conceal, transmit and reveal information. It draws on music theory, mathematics, acoustics, computer science, linguistics and philosophy.
 
-## About
+[Visit the Cryptophonics Archive](https://vincentvanvivaldi.github.io/Cryptophonics/)
 
-Cryptophonics is an interdisciplinary field dedicated to the study of
-concealing, transmitting and discovering information through music.
+## Opus I — Merry Enigmas
 
-It explores the intersections of music theory, mathematics, physics,
-computer science, cryptography, steganography, acoustics, linguistics
-and philosophy.
+<img src="Opus-I-Lepus.png" width="320" alt="A numeral one and a question mark share a single base beneath the stars of Lepus.">
 
-Each composition constitutes an artistic expression and an intellectual
-enigma, inviting listeners to become investigators and participants in
-the creative process.
-
-## The Cryptophonics Archive
-
-[Visit the official website](https://vincentvanvivaldi.github.io/Cryptophonics/)
-
-This repository serves as a freely accessible and continuously evolving
-archive of musical enigmas, study guides, discoveries and techniques.
-
-## Discography
-
-### Opus I — Merry Enigmas
-
-![Merry Enigmas](Opus-I-Lepus.png)
-
-#### I. Cannot the Primary Be Prime?
+### I. Cannot the Primary Be Prime?
 
 *Before there were many, there was one.*
 
-Two hidden pages await discovery within this composition.
+[Explore Merry Enigmas on YouTube](https://youtube.com/playlist?list=PLJTxv8vD9gLM)
 
-One includes unity.
-The other excludes it.
+Two readings of the same passage open two hidden pages. One includes unity. The other excludes it.
 
-Can you discover both?
-
-- [Be Guided by the White Rabbit](https://vincentvanvivaldi.github.io/Cryptophonics/be-guided-by-the-white-rabbit.html)
-- [The Curios' Guide to Cryptophonalysis I](https://vincentvanvivaldi.github.io/Cryptophonics/The-Curios-Guide-to-Cryptophonalysis-I.zip)
-- [Study Guide](Cryptophonics-Volume-I-Study-Guide.pdf)
-- Solution Manual — Awaiting discovery
+- [Be Guided by the White Rabbit](https://vincentvanvivaldi.github.io/Cryptophonics/be-guided-by-the-white-rabbit.html) to try both readings in your browser.
+- [The Curios' Guide to Cryptophonalysis I](The-Curios-Guide-to-Cryptophonalysis-I.pdf) includes a numbered score and progressive hints.
 
 ## The Cryptophonic Challenge
 
-Each opus introduces musical enigmas accompanied by freely accessible
-study guides and progressive hints.
+[Submit both keys on GitHub](https://github.com/VincentVanVivaldi/Cryptophonics/issues/new?template=opus-i.yml)
 
-Cryptophonalysts are invited to publish their discoveries in the
-comments section of the corresponding official YouTube release.
+**Official submissions are public GitHub issues.** Keep the spoiler title unchanged. Enter both keys in the same issue. To correct a key, submit a new issue. Its creation time applies.
 
-Upon verification of the first complete and correct solution, the
-corresponding Solution Manual will be published and the archive updated.
+**Solving together?** Choose one representative to submit for the whole team. Agree on your public credit line first. You may use a team name, consenting members’ pseudonyms or both. The representative’s GitHub account and anything entered in the form remain public, even if you choose anonymous recognition in the Hall.
+
+**YouTube comments are for discussion.** Share observations, questions and spoiler-free methods now. Please save the keys, hidden texts and complete walkthroughs until the Solution Manual appears. Then we encourage you to compare answers and explain how you found them. Begin comments that reveal a solution with **SPOILER**.
 
 ## Hall of Curious Minds
 
-*Where curiosity is honoured and discovery is immortalised.*
+*To those who hear beyond what is heard.*
 
-The Hall of Curious Minds is dedicated to those whose curiosity,
-ingenuity and perseverance have unveiled the mysteries concealed
-within music.
+We honour the first individual or team to submit both correct keys. Priority follows the earliest verifiable correct submission, using GitHub’s issue creation time in UTC. Once I verify the pair, I’ll publish the Solution Manual and update the archive.
 
-Every verified first discovery shall be recorded here in recognition
-of its contribution to the history of Cryptophonics.
-
-May their discoveries inspire questions yet unasked and illuminate
-paths yet unexplored.
-
-### Opus I — Merry Enigmas
-
-| Composition | First Discoverer | Date of Discovery | Status |
-|:------------|:----------------:|:-----------------:|:------:|
+| Composition | Discoverer or team | Date of discovery (UTC) | Status |
+|---|---|---|---|
 | Cannot the Primary Be Prime? | — | — | 🔒 Undiscovered |
-
-### Conditions of Recognition
-
-- Both hidden messages must be successfully discovered.
-- Both correct keys must be published in a single comment under
-  the corresponding official YouTube release.
-- Priority shall be determined by the earliest verifiable
-  correct submission.
-- Discoverers may be recognised by their name, pseudonym or
-  preferred public identity.
-- Original alternative methods of discovery may receive
-  independent recognition.
 
 *May every discovery become the beginning of another.*
 
 ## Codex Cryptophonicus
 
-The Codex Cryptophonicus is a continuously evolving compendium of
-cryptophonic techniques, principles and discoveries.
-
-As successive enigmas are solved, their underlying methodologies will
-be documented and incorporated into the Codex, establishing a foundation
-for future exploration and innovation.
+As enigmas are solved, the Codex will document the techniques behind them so that future cryptophonalysts can build on earlier discoveries.
 
 ## Philosophy
 
@@ -116,6 +61,4 @@ for future exploration and innovation.
 
 *Through space I wandered. Through time I wondered.*
 
-**Vincent Van Vivaldi**
-
-MMXXVII
+**Vincent Van Vivaldi** · MMXXVII
